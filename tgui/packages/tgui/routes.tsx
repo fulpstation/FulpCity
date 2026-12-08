@@ -108,16 +108,27 @@ export function getRoutedComponent(name: string) {
 }
 
 // DARKPACK EDIT ADD START - Adding our Interfaces to the list of UIs that are read.
+// Fulp edit - Adding our Interfaces to the list of UIs that are read.
+const requireFulpInterface = require.context(
+  './fulpui-patches',
+  true,
+  /^(?!.*\.test\.(tsx?|jsx?)).*\.(tsx?|jsx?)$/,
+);
 const getComponent = (interfacePath) => {
   let esModule = null;
   try {
     esModule = requireDarkpackInterface(interfacePath);
   } catch (err) {
-    esModule = requireInterface(interfacePath);
+    try {
+      esModule = requireFulpInterface(interfacePath);
+    } catch (err) {
+      esModule = requireInterface(interfacePath);
+    }
   }
 
   return esModule;
 };
+// Fulp edit END
 // DARKPACK EDIT ADD END
 
 export function RoutedComponent() {

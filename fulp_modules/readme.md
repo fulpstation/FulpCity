@@ -3,6 +3,7 @@
 ## Contribute to TG, Darkpack, or Fulp?
 
 As we are a DarkPack downstream (thus a TG downstream), any PR that they merge, will eventually trickle down to us. We highly encourage contributors to PR to TG or DarkPack, rather than Fulp, as it will help us both in the long run.
+
 - <https://github.com/tgstation/tgstation>
 - <https://github.com/DarkPack13/SecondCity>
 
@@ -44,7 +45,7 @@ We are incredibly strict in modularity, and Pull Requests can (and will) be quic
 
 Any edits to TG files MUST be documented in tg_edits.md - This is because it is the primary file Contributors will look at to ensure all Fulp code persists through TGUs.
 
-![image](https://i.imgur.com/4p3iTRx.jpg)
+![image](https://i.imgur.com/0Ib4Mug.png)
 
 # Workflows
 
@@ -58,7 +59,7 @@ While this isn't required, FulpCity and your own fork has different workflows, s
 
 ### Defines
 
-Defines need to be ticked (i.e. listed in the .dme) before the files where they're used. This includes helpers, symbolic constants, etc. If we were to keep our defines inside of the `fulp_modules` folder, they would be ticked before *our* files, but *after* TG's files. This is a problem if we ever want to make use of them in a TG-Edit, or in other files that must be placed outside of `fulp_modules`.
+Defines need to be ticked (i.e. listed in the .dme) before the files where they're used. This includes helpers, symbolic constants, etc. If we were to keep our defines inside of the `fulp_modules` folder, they would be ticked before _our_ files, but _after_ TG's files. This is a problem if we ever want to make use of them in a TG-Edit, or in other files that must be placed outside of `fulp_modules`.
 
 For this reason, all our defines are placed in a subfolder called `fulp_defines`, inside of TG's `code/__DEFINES` folder. This way, they are ticked immediately after TG's defines.
 
@@ -66,9 +67,9 @@ For this reason, all our defines are placed in a subfolder called `fulp_defines`
 
 Maps are kept outside of `fulp_modules` for two reasons.
 
- - In the case of stations and shuttles, the code that loads maps requires them to adhere to a certain file structure. This, in turn, forces us to keep their .json file and .dmm files within the `_maps` folder.
+- In the case of stations and shuttles, the code that loads maps requires them to adhere to a certain file structure. This, in turn, forces us to keep their .json file and .dmm files within the `_maps` folder.
 
- - In the case of ruins and other non-station maps, we keep them inside the `_maps/fulp_maps` folder so that the UpdatePaths tool can find and update them without needing to modify the script.
+- In the case of ruins and other non-station maps, we keep them inside the `_maps/fulp_maps` folder so that the UpdatePaths tool can find and update them without needing to modify the script.
 
 ### TGUI
 
@@ -77,10 +78,11 @@ Due to how TG handles TGUI, there is currently no known way to make this hosted 
 ## TGU
 
 TGU (TG Update) is when a Contributor updates our repository to the latest version of DP Code (<https://github.com/DarkPack13/SecondCity/>)
-We do NOT have a mirror bot, so things must be manually done with GitBash (<https://gitforwindows.org/>) by setting tgstation/tgstation as your remote upstream. If you do not know how, you can ask in the Discord for help.
+We do NOT have a mirror bot, so things must be manually done with GitBash (<https://gitforwindows.org/>) by setting DarkPack13/SecondCity as your remote upstream. If you do not know how, you can ask in the Discord for help.
 
 When a Contributor does a TGU, there are a few things to make sure functions properly:
-1) No FulpCity edits or files are being deleted. You can use our tg_edits.md file to help guide you through this, as it lists all our edits.
-2) The tgstation.dme file isn't commenting out any Fulp files and is fully up-to-date.
+
+1. No FulpCity edits or files are being deleted. You can use our tg_edits.md file to help guide you through this, as it lists all our edits.
+2. The tgstation.dme file isn't commenting out any Fulp files and is fully up-to-date.
 
 Just as a note, A TGU should occur maximum every 2 months, as to not weight too much work on maintaining our own code to match our upstream's.
