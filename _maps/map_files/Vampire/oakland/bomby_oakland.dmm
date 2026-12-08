@@ -7,6 +7,20 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
+"aab" = (
+/obj/machinery/defibrillator_mount/charging{
+	pixel_y = 30
+	},
+/obj/machinery/computer/operating,
+/turf/open/floor/iron/white/textured,
+/area/vtm/interior/endron_facility/restricted)
+"aac" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/open/floor/plating/canalplating,
+/area/vtm/interior/sewer)
 "aad" = (
 /turf/closed/wall/vampwall/brick,
 /area/vtm)
@@ -1145,12 +1159,11 @@
 /turf/open/water/vamp_sewer,
 /area/vtm/interior/sewer/nosferatu_warren)
 "aot" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = -9
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
-/turf/open/floor/plating/rough,
-/area/vtm/interior/sewer)
+/turf/open/indestructible/necropolis/air,
+/area/vtm/interior/wyrm_corrupted)
 "aoA" = (
 /obj/machinery/washing_machine,
 /obj/machinery/light/directional/west,
@@ -1805,10 +1818,7 @@
 "aws" = (
 /obj/structure/rack/clothing_hanger,
 /obj/item/target,
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = -9
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/misc/dirt,
 /area/vtm/interior/anarch/basement)
 "awt" = (
@@ -3555,7 +3565,7 @@
 	dir = 4
 	},
 /obj/machinery/light/small/directional/south,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
 "aUQ" = (
@@ -4370,10 +4380,10 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/endron_facility/plant)
 "bed" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_1-old"
-	},
 /obj/effect/landmark/event_spawn/szlachta,
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 1
+	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
 "bee" = (
@@ -4743,9 +4753,8 @@
 /obj/effect/turf_decal/stripes{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/wyrm_corrupted)
@@ -8232,9 +8241,8 @@
 /turf/open/floor/plating,
 /area/vtm/interior/subway)
 "caF" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 9
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 5
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
@@ -10691,7 +10699,7 @@
 /area/vtm/outside/financialdistrict)
 "cBP" = (
 /obj/structure/closet/secure_closet/freezer/meat/open,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior)
 "cBX" = (
@@ -11353,13 +11361,12 @@
 /obj/effect/turf_decal/siding/white{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
 /obj/effect/mapping_helpers/door/access/police,
 /obj/effect/mapping_helpers/door/lock_difficulty/five,
 /obj/effect/mapping_helpers/door/lock,
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
+	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
 "cLC" = (
@@ -12699,7 +12706,7 @@
 /area/vtm/outside/giovanni/courtyard)
 "deZ" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/machinery/light/directional/north,
 /turf/open/floor/city/factory,
 /area/vtm/interior)
@@ -12951,7 +12958,7 @@
 /area/vtm/interior/strip)
 "dhL" = (
 /obj/structure/closet/secure_closet/freezer/meat/open,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/shop)
 "dhM" = (
@@ -13009,9 +13016,8 @@
 /turf/open/floor/carpet/red,
 /area/vtm/interior/apartment)
 "diH" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 6
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/wyrm_corrupted)
@@ -13791,8 +13797,8 @@
 /area/vtm/interior/setite)
 "drV" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/vegetarian,
-/obj/item/storage/box/ingredients/carnivore,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/item/reagent_containers/condiment/milk{
 	name = "full cream milk"
 	},
@@ -13801,8 +13807,8 @@
 /obj/item/reagent_containers/condiment/milk{
 	name = "full cream milk"
 	},
-/obj/item/storage/box/ingredients/vegetarian,
-/obj/item/storage/box/ingredients/exotic,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/item/food/dough,
 /obj/item/food/dough,
 /obj/item/food/grown/tomato,
@@ -14524,9 +14530,8 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/supply)
 "dBA" = (
-/obj/effect/decal/cleanable/blood/footprints{
-	dir = 1;
-	icon_state = "trails_1-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 6
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
@@ -14623,12 +14628,10 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/millennium_tower)
 "dCy" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
 	},
+/obj/effect/decal/cleanable/blood/trail,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/police)
 "dCC" = (
@@ -16157,9 +16160,7 @@
 /turf/open/floor/plating/sidewalk/old,
 /area/vtm/interior/giovanni)
 "dVA" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor4-old"
-	},
+/obj/effect/decal/cleanable/blood/trail,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/littleitaly)
 "dVB" = (
@@ -16840,10 +16841,8 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/baywalk)
 "edO" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
-	},
 /obj/machinery/light/broken/directional/west,
+/obj/effect/decal/cleanable/blood/gibs,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/police)
 "eea" = (
@@ -17308,16 +17307,6 @@
 	},
 /turf/closed/wall/vampwall/bar,
 /area/vtm/interior/anarch)
-"ejM" = (
-/obj/structure/railing{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = 4
-	},
-/turf/open/floor/plating/canalplating,
-/area/vtm/interior/sewer)
 "ejP" = (
 /obj/effect/turf_decal/bordur/corner,
 /obj/effect/landmark/npcability,
@@ -18095,11 +18084,11 @@
 /turf/open/floor/iron/stairs/black/right,
 /area/vtm/outside/financialdistrict)
 "evl" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
-/turf/open/floor/city/church,
-/area/vtm/interior/giovanni/basement)
+/turf/open/misc/dirt,
+/area/vtm/interior/wyrm_corrupted)
 "evo" = (
 /obj/effect/decal/coastline{
 	dir = 6
@@ -18424,7 +18413,7 @@
 /obj/effect/turf_decal/siding/grey{
 	dir = 4
 	},
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/plating,
 /area/vtm/interior/apartment)
 "ezq" = (
@@ -20666,11 +20655,9 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch/basement)
 "fch" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter2-old"
-	},
-/turf/open/floor/city/toilet,
-/area/vtm/interior/giovanni/basement)
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/wyrm_corrupted)
 "fcx" = (
 /obj/structure/rack,
 /obj/item/storage/box/syringes,
@@ -22303,9 +22290,7 @@
 	pixel_y = -7;
 	anchored = 1
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
 "fvR" = (
@@ -24153,9 +24138,7 @@
 /turf/open/floor/city/plating,
 /area/vtm/interior/tzimisce_sanctum)
 "fUK" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter2-old"
-	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -24994,9 +24977,7 @@
 /turf/open/floor/city/factory,
 /area/vtm/interior/church/staff)
 "get" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor2-old"
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
 "geD" = (
@@ -27331,9 +27312,11 @@
 /turf/open/floor/plating/granite/black,
 /area/vtm)
 "gJN" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
+/obj/structure/toilet{
+	pixel_y = 16;
+	pixel_x = -5
 	},
+/obj/effect/decal/cleanable/blood/splatter,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -30101,7 +30084,7 @@
 "hrA" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/vegetarian,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/item/storage/fancy/egg_box,
 /obj/item/reagent_containers/condiment/milk{
 	name = "full cream milk"
@@ -30109,8 +30092,8 @@
 /obj/item/reagent_containers/condiment/milk{
 	name = "full cream milk"
 	},
-/obj/item/storage/box/ingredients/carnivore,
-/obj/item/storage/box/ingredients/vegetarian,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/item/storage/box/ingredients/american,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/anarch)
@@ -30130,13 +30113,11 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
 "hrY" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
 /obj/structure/toilet{
 	pixel_y = 16;
 	pixel_x = 5
 	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -30384,9 +30365,7 @@
 /turf/open/floor/carpet/royalblue,
 /area/vtm/interior/jazzclub)
 "huM" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
+/obj/effect/decal/cleanable/blood/trail,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/police)
 "huP" = (
@@ -31362,7 +31341,7 @@
 /area/vtm/interior)
 "hHX" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/machinery/light/directional/north,
 /turf/open/floor/city/clinic,
 /area/vtm/interior)
@@ -32602,19 +32581,6 @@
 	color = "#bfbfbf"
 	},
 /area/vtm/interior/anarch/basement)
-"hZo" = (
-/obj/machinery/computer/operating{
-	icon_keyboard = "laptop_key";
-	icon_screen = "medlaptop";
-	icon_state = "laptop";
-	pixel_y = 5
-	},
-/obj/machinery/defibrillator_mount/charging{
-	pixel_y = 30
-	},
-/obj/structure/table/countertop/purple,
-/turf/open/floor/iron/white/textured,
-/area/vtm/interior/endron_facility/restricted)
 "hZr" = (
 /obj/structure/rack,
 /obj/item/clothing/neck/large_scarf/blue,
@@ -34151,16 +34117,15 @@
 "iqw" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /obj/effect/turf_decal/siding/grey,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
 "iqB" = (
 /obj/structure/curtain{
 	pixel_y = 15
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
@@ -37016,9 +36981,8 @@
 /area/vtm/interior)
 "jag" = (
 /obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 6
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/wyrm_corrupted)
@@ -37219,11 +37183,10 @@
 /area/vtm/outside/fishermanswharf/lower)
 "jcf" = (
 /obj/effect/turf_decal/box,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
 /obj/machinery/light/broken/directional/north,
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
+	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/wyrm_corrupted)
 "jcg" = (
@@ -37845,9 +37808,7 @@
 /turf/open/water/vamp_sewer/border,
 /area/vtm/interior/sewer)
 "jjB" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor2-old"
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -38840,10 +38801,7 @@
 	pixel_y = 32
 	},
 /obj/structure/barrels/rand,
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = 4
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/misc/dirt,
 /area/vtm/interior/anarch/basement)
 "juK" = (
@@ -40459,11 +40417,11 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/clinic)
 "jQA" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor7-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 5
 	},
-/turf/open/floor/plating/rough,
-/area/vtm/interior/sewer)
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/wyrm_corrupted)
 "jQD" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 8
@@ -41767,10 +41725,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/littleitaly/apartments)
 "kgJ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
+/obj/effect/decal/cleanable/blood/tracks,
 /turf/open/misc/dirt,
 /area/vtm/interior/wyrm_corrupted)
 "kgK" = (
@@ -43433,11 +43388,9 @@
 /turf/open/misc/grass/nosmooth,
 /area/vtm/outside/pacificheights/community)
 "kBw" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
-	},
-/turf/open/floor/plating/rough/cave,
-/area/vtm/interior/giovanni/basement)
+/obj/effect/decal/cleanable/blood/tracks,
+/turf/open/indestructible/necropolis/air,
+/area/vtm/interior/wyrm_corrupted)
 "kBG" = (
 /obj/structure/chair/wood/darkpack/red{
 	dir = 8
@@ -43590,9 +43543,8 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment)
 "kDW" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 10
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/factory,
 /area/vtm/interior/giovanni/basement)
@@ -44887,9 +44839,7 @@
 /turf/closed/wall/vampwall/painted,
 /area/vtm/interior/supply)
 "kVY" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/city/toilet,
 /area/vtm/interior/giovanni/basement)
 "kWc" = (
@@ -46632,8 +46582,8 @@
 /turf/open/floor/wood/herring,
 /area/vtm/interior/giovanni)
 "lrb" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/giovanni/basement)
@@ -47353,7 +47303,7 @@
 "lAW" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /obj/effect/turf_decal/siding/white,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior)
 "lAX" = (
@@ -48998,9 +48948,8 @@
 /turf/open/floor/city/toilet,
 /area/vtm/interior/shop)
 "lWy" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
@@ -49359,7 +49308,7 @@
 /obj/item/stack/dollar/hundred,
 /obj/item/stack/sheet/mineral/diamond,
 /obj/item/stack/sheet/mineral/gold,
-/obj/item/watch,
+/obj/item/clothing/watch,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/shop)
 "mbp" = (
@@ -49572,7 +49521,7 @@
 /area/vtm/interior)
 "mdt" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment)
 "mdA" = (
@@ -49797,9 +49746,7 @@
 	},
 /area/vtm/interior/sewer/nosferatu_warren)
 "mfI" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor5-old"
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/littleitaly)
 "mfS" = (
@@ -50068,8 +50015,8 @@
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/tzimisce_sanctum)
 "mjk" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_1-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 1
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
@@ -51785,7 +51732,7 @@
 /obj/item/food/raw_meatball,
 /obj/item/food/grown/tomato,
 /obj/item/food/grown/tomato,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/industrial,
 /area/vtm/interior/littleitaly/apartments)
 "mGo" = (
@@ -52061,16 +52008,10 @@
 	},
 /area/vtm/outside/pacificheights)
 "mJP" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter2-old"
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 8
 	},
-/obj/structure/toilet{
-	pixel_y = 16;
-	pixel_x = -5
-	},
-/turf/open/floor/plating/concrete{
-	color = "#bfbfbf"
-	},
+/turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
 "mJQ" = (
 /obj/machinery/hydroponics/simple/plastic,
@@ -52579,10 +52520,10 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police)
 "mQP" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
 /obj/structure/bed,
+/obj/effect/decal/cleanable/blood{
+	icon_state = "splatter2-old"
+	},
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -53849,9 +53790,7 @@
 "neL" = (
 /obj/structure/bed/maint,
 /obj/item/restraints/handcuffs/cable,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
 "neP" = (
@@ -57199,7 +57138,7 @@
 /area/vtm/interior/sewer/police)
 "nVT" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior)
 "nWe" = (
@@ -58706,12 +58645,8 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/shop)
 "olJ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 10
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
@@ -59046,9 +58981,7 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/culture)
 "opn" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/city/church,
 /area/vtm/interior/giovanni/basement)
 "opu" = (
@@ -59546,9 +59479,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/chantry/basement)
 "owP" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor6-old"
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
 "owY" = (
@@ -61117,7 +61048,7 @@
 	dir = 8
 	},
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/apartment)
 "oPQ" = (
@@ -62344,7 +62275,7 @@
 /area/vtm/interior/jazzclub)
 "pfp" = (
 /obj/effect/turf_decal/siding/thinplating/dark,
-/obj/structure/sign/plaques/kiddie/library{
+/obj/structure/plaque/kiddie/library{
 	pixel_y = 33
 	},
 /obj/machinery/libraryscanner,
@@ -65050,9 +64981,7 @@
 	},
 /area/vtm/interior/sewer/nosferatu_warren)
 "pMS" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/misc/dirt,
 /area/vtm/interior/giovanni/basement)
 "pMT" = (
@@ -65063,13 +64992,8 @@
 	pixel_y = -10;
 	pixel_x = -13
 	},
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor6-old"
-	},
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = -9
-	},
+/obj/effect/decal/cleanable/blood/trail,
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/littleitaly)
 "pNa" = (
@@ -65336,9 +65260,7 @@
 /turf/open/openspace,
 /area/vtm/interior/laundromat)
 "pPF" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -65546,7 +65468,7 @@
 /area/vtm/outside/fishermanswharf/ghetto)
 "pSl" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /obj/effect/turf_decal/siding/grey{
 	dir = 4
 	},
@@ -66731,13 +66653,11 @@
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/anarch)
 "qid" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
 /obj/structure/toilet{
 	pixel_y = 16;
 	pixel_x = -5
 	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -72056,10 +71976,6 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/financialdistrict)
 "rxU" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
 /obj/item/flashlight/flare/candle/infinite{
 	pixel_x = 4;
 	pixel_y = 12;
@@ -72073,6 +71989,9 @@
 	pixel_x = -6;
 	pixel_y = 11;
 	anchored = 1
+	},
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/church,
 /area/vtm/interior/giovanni/basement)
@@ -72145,9 +72064,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/shop)
 "ryG" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
 "ryW" = (
@@ -74492,12 +74409,11 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/church)
 "sfa" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 5
 	},
-/turf/open/floor/plating/rough/cave,
-/area/vtm/interior/giovanni/basement)
+/turf/open/floor/city/circled,
+/area/vtm/interior/wyrm_corrupted)
 "sfh" = (
 /obj/fusebox,
 /obj/effect/turf_decal/siding/grey,
@@ -78867,13 +78783,8 @@
 	pixel_x = 9
 	},
 /obj/machinery/light/prince/directional/east,
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old";
-	pixel_x = -17
-	},
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor7-old"
-	},
+/obj/effect/decal/cleanable/blood/trail,
+/obj/effect/decal/cleanable/blood/gibs,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/littleitaly)
 "tkp" = (
@@ -79564,11 +79475,9 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "tsJ" = (
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor2-old"
-	},
-/turf/open/floor/plating/rough,
-/area/vtm/interior/sewer)
+/obj/effect/decal/cleanable/blood/tracks,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/giovanni/basement)
 "tsQ" = (
 /obj/effect/decal/cleanable/food/flour,
 /turf/open/floor/city/bacotell,
@@ -79649,8 +79558,8 @@
 /area/vtm/interior/endron_facility)
 "ttY" = (
 /obj/structure/closet/secure_closet/freezer,
-/obj/item/storage/box/ingredients/random,
-/obj/item/storage/box/ingredients/carnivore,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/clinic/haven)
 "tua" = (
@@ -80510,9 +80419,7 @@
 /turf/open/floor/carpet,
 /area/vtm/interior/bianchiBank)
 "tFY" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/city/factory,
 /area/vtm/interior/giovanni/basement)
 "tGg" = (
@@ -80548,7 +80455,7 @@
 /obj/item/food/raw_meatball,
 /obj/item/food/grown/tomato,
 /obj/item/food/grown/tomato,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/littleitaly/apartments)
 "tGA" = (
@@ -81271,9 +81178,7 @@
 /obj/effect/decal/cleanable/blood/old{
 	icon_state = "floor4-old"
 	},
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "trails_1-old"
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/anarch/basement)
 "tPd" = (
@@ -82085,7 +81990,7 @@
 	pixel_y = -9;
 	pixel_x = -6
 	},
-/obj/item/watch,
+/obj/item/clothing/watch,
 /turf/open/floor/plating/roofwalk,
 /area/vtm)
 "tYw" = (
@@ -82551,7 +82456,7 @@
 /area/vtm/interior/tzimisce_sanctum)
 "udp" = (
 /obj/effect/turf_decal/siding/wideplating/blue,
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	pixel_y = 29;
 	name = "\improper journalists plaque";
 	desc = "A memorial plaque referencing journalists that had lost their lives covering conflicts."
@@ -83591,9 +83496,8 @@
 /area/vtm/interior/millennium_tower/f2)
 "uqh" = (
 /obj/effect/decal/cleanable/blood/old,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 10
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/wyrm_corrupted)
@@ -83693,11 +83597,9 @@
 /turf/open/misc/dirt,
 /area/vtm/interior/sewer)
 "urP" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
-	},
 /obj/structure/bed/maint,
 /obj/item/restraints/handcuffs/cable,
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
 "usb" = (
@@ -83889,9 +83791,9 @@
 "uuP" = (
 /obj/effect/decal/pallet,
 /obj/structure/closet/crate,
-/obj/item/watch,
-/obj/item/watch,
-/obj/item/watch,
+/obj/item/clothing/watch,
+/obj/item/clothing/watch,
+/obj/item/clothing/watch,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/supply)
@@ -84094,9 +83996,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/pacificheights)
 "uyb" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter6-old"
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer/police)
 "uyd" = (
@@ -84873,10 +84773,8 @@
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/lock_difficulty/four,
 /obj/structure/vampdoor/old,
-/obj/effect/decal/cleanable/blood/old{
-	icon_state = "floor7-old"
-	},
 /obj/effect/mapping_helpers/door/access/sabbat,
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
 "uHf" = (
@@ -85190,9 +85088,8 @@
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/financialdistrict)
 "uJS" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/wyrm_corrupted)
@@ -85253,9 +85150,8 @@
 /turf/open/floor/city/factory,
 /area/vtm/interior/giovanni/basement)
 "uLl" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 10
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 6
 	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
@@ -85873,22 +85769,20 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/interior)
 "uTE" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/trail,
+/turf/open/floor/plating/concrete{
+	color = "#bfbfbf"
 	},
-/turf/open/floor/city/factory,
-/area/vtm/interior/giovanni/basement)
+/area/vtm/interior/sewer/police)
 "uTI" = (
 /obj/effect/decal/graffiti,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/pacificheights/industrial)
 "uTK" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
 /obj/machinery/light/red/directional/north,
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 9
+	},
 /turf/open/floor/city/circled,
 /area/vtm/interior/wyrm_corrupted)
 "uUj" = (
@@ -86208,9 +86102,8 @@
 /area/vtm/outside/chinatown)
 "uZP" = (
 /obj/machinery/sprinkler/area_managed,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 9
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/wyrm_corrupted)
@@ -87220,8 +87113,8 @@
 	pixel_y = 16
 	},
 /obj/item/food/meatclown,
-/obj/item/storage/box/ingredients/random,
-/obj/item/storage/box/ingredients/carnivore,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/clinic/haven)
 "vmq" = (
@@ -87705,10 +87598,7 @@
 /area/vtm/outside/financialdistrict)
 "vud" = (
 /obj/machinery/sprinkler/area_managed,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
+/obj/effect/decal/cleanable/blood/tracks,
 /turf/open/indestructible/necropolis/air,
 /area/vtm/interior/wyrm_corrupted)
 "vuq" = (
@@ -88572,7 +88462,7 @@
 	dir = 8
 	},
 /obj/structure/closet/secure_closet/freezer/meat/open,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/industrial/large,
 /area/vtm/interior/apartment)
 "vGl" = (
@@ -89107,9 +88997,7 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/police/upstairs)
 "vNZ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter1-old"
-	},
+/obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/city/circled,
 /area/vtm/interior/sewer/police)
 "vOb" = (
@@ -90329,10 +90217,8 @@
 /turf/open/floor/city/factory,
 /area/vtm/interior/church/staff)
 "wda" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "splatter4-old"
-	},
 /obj/structure/bed,
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -91883,9 +91769,8 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
 "wvN" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 5
 	},
 /turf/open/indestructible/necropolis/air,
 /area/vtm/interior/wyrm_corrupted)
@@ -91927,7 +91812,7 @@
 /area/vtm/interior)
 "wwf" = (
 /obj/structure/closet/secure_closet/freezer/meat/open,
-/obj/item/storage/box/ingredients/random,
+/obj/item/storage/box/ingredients/wildcard,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/apartment)
 "wwk" = (
@@ -92623,9 +92508,8 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/sewer)
 "wDd" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 8
 	},
 /turf/open/floor/city/church,
 /area/vtm/interior/giovanni/basement)
@@ -95016,10 +94900,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police/upstairs)
 "xha" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old";
-	dir = 4
-	},
+/obj/effect/decal/cleanable/blood,
 /turf/open/floor/city/toilet,
 /area/vtm/interior/giovanni/basement)
 "xhq" = (
@@ -96155,14 +96036,13 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/hotel)
 "xwG" = (
-/obj/effect/decal/cleanable/blood/footprints{
-	dir = 1;
-	icon_state = "trails_1-old"
-	},
 /obj/item/flashlight/flare/candle/infinite{
 	pixel_x = 13;
 	pixel_y = 4;
 	anchored = 1
+	},
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 6
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/giovanni/basement)
@@ -97108,9 +96988,8 @@
 /turf/open/floor/city/circled,
 /area/vtm/interior/shop)
 "xIb" = (
-/obj/effect/decal/cleanable/blood/footprints{
-	dir = 1;
-	icon_state = "trails_1-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 10
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/giovanni/basement)
@@ -97927,11 +97806,11 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/police)
 "xTf" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "trails_2-old"
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 9
 	},
-/turf/open/floor/city/circled,
-/area/vtm/interior/sewer/police)
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/giovanni/basement)
 "xTg" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk,
@@ -101505,7 +101384,7 @@ gmr
 nhs
 mwF
 gmr
-diH
+fch
 jmr
 uvs
 uvs
@@ -102115,7 +101994,7 @@ uTK
 uqh
 iAz
 bDg
-kgJ
+evl
 iAz
 jmr
 uvs
@@ -102315,11 +102194,11 @@ uvs
 uvs
 uvs
 kNJ
-diH
+jQA
 diH
 vBY
 iAz
-kgJ
+evl
 lTb
 jmr
 uvs
@@ -102929,7 +102808,7 @@ uvs
 kNJ
 dam
 pYE
-uJS
+sfa
 vud
 lwF
 xxo
@@ -104356,7 +104235,7 @@ uvs
 jmr
 jmr
 uGf
-wvN
+aot
 pYN
 xEJ
 inX
@@ -104561,7 +104440,7 @@ jmr
 uGf
 xEJ
 wvN
-wvN
+kBw
 sto
 dOS
 mqd
@@ -108483,7 +108362,7 @@ uaT
 uaT
 grg
 jns
-lrb
+pMS
 pwb
 ihu
 opn
@@ -108899,12 +108778,12 @@ pwb
 tua
 ufh
 tua
-fch
+kVY
 tua
 sJz
 prZ
 uaT
-dBA
+xTf
 xIb
 lof
 aej
@@ -109097,7 +108976,7 @@ jns
 uaT
 opn
 prZ
-evl
+opn
 prZ
 pwb
 rBa
@@ -109106,8 +108985,8 @@ prZ
 tua
 prZ
 tua
-dBA
-dBA
+tsJ
+tsJ
 dBA
 xwG
 lof
@@ -109709,7 +109588,7 @@ bnb
 bnb
 bnb
 pwb
-uTE
+kDW
 tua
 pwb
 hqZ
@@ -110127,7 +110006,7 @@ uaT
 uaT
 prZ
 vjq
-lrb
+pMS
 jns
 uvs
 tuX
@@ -110330,7 +110209,7 @@ jns
 urP
 uaT
 uaT
-uTE
+kDW
 wDq
 jns
 uvs
@@ -110530,11 +110409,11 @@ hlT
 uaT
 rLS
 jns
-lrb
+pMS
 wDq
 uaT
 hjJ
-uTE
+kDW
 jns
 jns
 uvs
@@ -110738,7 +110617,7 @@ pwb
 cla
 pwb
 iec
-sfa
+olJ
 jns
 uvs
 uvs
@@ -110927,7 +110806,7 @@ vDS
 vDS
 bnb
 rNi
-sfa
+olJ
 uaT
 gYE
 bnb
@@ -111131,7 +111010,7 @@ vDS
 bnb
 bnb
 jAJ
-sfa
+olJ
 uaT
 uaT
 bnb
@@ -111335,7 +111214,7 @@ bnb
 bnb
 kgO
 uaT
-sfa
+olJ
 uaT
 uaT
 kgO
@@ -111742,7 +111621,7 @@ vDS
 bnb
 rOT
 dGB
-kBw
+ryG
 uaT
 uaT
 uaT
@@ -115918,7 +115797,7 @@ ozs
 oko
 fEE
 rjk
-fUK
+uTE
 oko
 oqz
 oqz
@@ -117132,7 +117011,7 @@ uvs
 uvs
 uvs
 oko
-mJP
+qid
 rjk
 rjk
 oko
@@ -117142,7 +117021,7 @@ rjk
 oko
 unX
 fPp
-fUK
+pPF
 oko
 uZS
 opa
@@ -117155,7 +117034,7 @@ unX
 cXn
 rjk
 oko
-qid
+gJN
 rjk
 jAB
 jAB
@@ -117337,7 +117216,7 @@ uvs
 uvs
 oko
 iaH
-gJN
+pPF
 dOt
 oko
 lMl
@@ -117760,7 +117639,7 @@ hBy
 iiz
 wih
 oko
-lWy
+mJP
 nrZ
 oko
 rOF
@@ -118578,12 +118457,12 @@ qtd
 cRz
 caF
 bed
-xTf
 mjk
 mjk
 mjk
-xTf
-xTf
+mjk
+mjk
+mjk
 uLl
 pjz
 cqA
@@ -126944,7 +126823,7 @@ uvs
 uvs
 tuX
 iPJ
-ejM
+aac
 fdS
 cXh
 vFf
@@ -134045,10 +133924,10 @@ tuX
 scP
 pHD
 oOl
-gXV
+owP
 uHb
-jQA
-gXV
+owP
+owP
 pkF
 oOl
 oOl
@@ -134247,8 +134126,8 @@ oOl
 iXZ
 tuX
 pde
-jQA
-aot
+owP
+owP
 pHD
 tuX
 fQD
@@ -134660,8 +134539,8 @@ kNk
 tuX
 rzg
 tcZ
-gXV
-tsJ
+owP
+owP
 gkF
 ojC
 tuX
@@ -134704,7 +134583,7 @@ lFf
 rBX
 jyO
 cMh
-hZo
+aab
 imL
 imL
 fBd
@@ -134863,7 +134742,7 @@ kNk
 wip
 tuX
 nnB
-aot
+owP
 owP
 eKA
 uuy

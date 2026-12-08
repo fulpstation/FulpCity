@@ -92,7 +92,7 @@
 
 /turf/open/floor/city/circled/Initialize(mapload)
 	. = ..()
-	if(icon_state == src::icon_state)
+	if(icon_state == /turf/open/floor/city/circled::icon_state) //Fulp edit - Fixes icon states for large floor platings
 		icon_state = "[base_icon_state][rand(1, 8)]"
 	base_icon_state = icon_state
 
