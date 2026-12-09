@@ -44,9 +44,9 @@ jobs:
 
       - name: "Compile"
         if: steps.value_holder.outputs.ACTIONS_ENABLED
-        # Fulp Edit - Replaces html/changelogs with fulp_modules/data/html/changelogs
+        # Fulp Edit - Replaces html/changelogs with fulp_modules/html/changelogs
         run: |
-          python tools/ss13_genchangelog.py fulp_modules/data/html/changelogs
+          python tools/ss13_genchangelog.py fulp_modules/html/changelogs
 
       - name: Commit
         if: steps.value_holder.outputs.ACTIONS_ENABLED
@@ -54,7 +54,7 @@ jobs:
           git config --local user.name "tgstation-ci[bot]"
           git config --local user.email "179393467+tgstation-ci[bot]@users.noreply.github.com"
           git pull origin master
-          git add fulp_modules/data/html/changelogs
+          git add fulp_modules/html/changelogs
           git commit -m "Automatic changelog compile [ci skip]" -a || true
         # Fulp Edit End
 

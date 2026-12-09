@@ -51,7 +51,7 @@ GLOBAL_DATUM(fulp_changelog_tgui, /datum/fulp_changelog)
 	var/list/data = list( "fulp_dates" = list() )
 	var/regex/ymlRegex = regex(@"\.yml", "g")
 
-	for(var/archive_file in sort_list(flist("fulp_modules/data/html/changelogs/archive/")))
+	for(var/archive_file in sort_list(flist("fulp_modules/html/changelogs/archive/")))
 		var/archive_date = ymlRegex.Replace(archive_file, "")
 		data["fulp_dates"] = list(archive_date) + data["fulp_dates"]
 
@@ -67,7 +67,7 @@ GLOBAL_DATUM(fulp_changelog_tgui, /datum/fulp_changelog)
 
 /datum/asset/fulp_changelog_item/New(date)
 	item_filename = SANITIZE_FILENAME("fulp_[date].yml")
-	SSassets.transport.register_asset(item_filename, file("fulp_modules/data/html/changelogs/archive/" + "[date].yml"))
+	SSassets.transport.register_asset(item_filename, file("fulp_modules/html/changelogs/archive/" + "[date].yml"))
 
 /datum/asset/fulp_changelog_item/send(client)
 	if (!item_filename)
