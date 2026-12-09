@@ -92,12 +92,12 @@
 	base_icon_state = "sidewalk_old"
 
 /turf/open/floor/plating/sidewalk/old/Initialize(mapload)
-	. = ..()
 	if(y%2) // These are designed to tile in blocks of 4, 64x64 resolution, not random picks- causes issues with seams otherwise.
 		icon_state = "[base_icon_state][1+(x%2)]"
 	else
 		icon_state = "[base_icon_state][3+(x%2)]"
 	base_icon_state = icon_state
+	. = ..()
 
 /turf/open/floor/plating/roofwalk
 	name = "roof"
@@ -147,14 +147,24 @@
 	footstep = FOOTSTEP_SIDEWALK
 	barefootstep = FOOTSTEP_SIDEWALK
 
+/turf/open/floor/plating/rough/Initialize(mapload)
+	. = ..()
+	var/area/my_area = loc
+	if(my_area.outdoors)
+		if(check_holidays(FESTIVE_SEASON))
+			icon_state = "snow[rand(1, 14)]"
+			footstep = FOOTSTEP_SNOW
+			barefootstep = FOOTSTEP_SNOW
+			heavyfootstep = FOOTSTEP_SNOW
+
 /turf/open/floor/plating/rough/cave
 	icon_state = "cave1"
 	base_icon_state = "cave"
 
 /turf/open/floor/plating/rough/cave/Initialize(mapload)
-	. = ..()
 	icon_state = "[base_icon_state][rand(1, 7)]"
 	base_icon_state = icon_state
+	. = ..()
 
 /turf/open/floor/plating/stone
 	name = "rough floor"
