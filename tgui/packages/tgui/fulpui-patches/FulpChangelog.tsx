@@ -15,8 +15,8 @@ import { classes } from 'tgui-core/react';
 
 import { resolveAsset } from '../assets';
 import { useBackend } from '../backend';
+import { ChangelogContent } from '../darkpack_interfaces/Changelog';
 import { sendAct as act } from '../events/act';
-import { ChangelogContent } from '../interfaces/Changelog';
 import { Window } from '../layouts';
 
 const icons = {
@@ -218,10 +218,7 @@ export class FulpChangelogContent extends Component<any, ChangelogState> {
         </p>
         <p>
           {'Recent GitHub contributors can be found '}
-          <a href="https://github.com/fulpstation/FulpCity/pulse">
-            here
-          </a>
-          .
+          <a href="https://github.com/fulpstation/FulpCity/pulse">here</a>.
         </p>
         <p>
           {

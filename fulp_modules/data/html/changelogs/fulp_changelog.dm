@@ -32,6 +32,9 @@ GLOBAL_DATUM(fulp_changelog_tgui, /datum/fulp_changelog)
 		ui = new(user, src, "FulpChangelog")
 		ui.open()
 
+/datum/fulp_changelog/ui_assets(mob/user)
+	return GLOB.changelog_tgui.ui_assets(user)
+
 /datum/fulp_changelog/ui_act(action, list/params, datum/tgui/ui, datum/ui_state/state)
 	. = ..()
 	if(.)
