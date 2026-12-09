@@ -7305,6 +7305,7 @@
 #include "code\modules\zombie\items.dm"
 #include "code\modules\zombie\organs.dm"
 #include "fulp_modules\faxes\fax.dm"
+#include "fulp_modules\html\changelogs\fulp_changelog.dm"
 #include "fulp_modules\mapping\areas.dm"
 #include "fulp_modules\mapping\decals.dm"
 #include "fulp_modules\mapping\landmarks.dm"
