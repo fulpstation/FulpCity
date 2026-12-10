@@ -27,7 +27,7 @@
 	if(possibleCkey)
 		return new /datum/tgs_message_content("This discord user is already linked to [possibleCkey]! Please contact an admin if that is incorrect!")
 	// check if the provided token actually exists
-	var/ckey = SSdiscord.find_discord_link_by_token(params, TRUE)
+	var/ckey = SSdiscord.find_discord_link_by_token(params, TRUE).ckey
 	if(!ckey)
 		return new /datum/tgs_message_content("No ckey found for the token you provided! It may have timed out!")
 	// do the update
