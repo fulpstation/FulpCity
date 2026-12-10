@@ -10,7 +10,6 @@
 	help_text = "Connects discord to your account on the game server"
 
 /datum/tgs_chat_command/verify/Run(datum/tgs_chat_user/sender, params)
-	var/message = ""
 	// early returns ripped from accountlink.dm
 	// config sanity checks
 	if(!CONFIG_GET(flag/sql_enabled))
@@ -28,7 +27,7 @@
 	if(possibleCkey)
 		return new /datum/tgs_message_content("This discord user is already linked to [possibleCkey]! Please contact an admin if that is incorrect!")
 	// check if the provided token actually exists
-	var/ckey = SSDiscord.find_discord_link_by_token(params, timebound = TRUE)
+	var/ckey = SSdiscord.find_discord_link_by_token(params, TRUE)
 	if(!ckey)
 		return new /datum/tgs_message_content("No ckey found for the token you provided! It may have timed out!")
 	// do the update
