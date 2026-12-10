@@ -20,7 +20,7 @@
 	if(!SSdiscord || !SSdiscord.reverify_cache)
 		return new /datum/tgs_message_content("Wait for the Discord subsystem to finish initialising.")
 	// check that the param looks like a token
-	if(length(params) > 100 || splittext(params, "-").len != 4)
+	if(length(params) > 100 || splittext(params, "-").len != 6)
 		return new /datum/tgs_message_content("That doesn't look like a valid token!")
 	// do they already have a link record?
 	var/possibleCkey = SSdiscord.lookup_ckey(sender.id)
